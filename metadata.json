@@ -1,0 +1,6 @@
+{
+  "name": "Furniture Management System",
+  "description": "A comprehensive Furniture Store Web Application featuring dual interfaces: an intuitive Customer storefront and a robust Admin panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
